@@ -1,0 +1,56 @@
+PROCESADOR DE HORARIOS
+
+IMPORTANTE
+
+Debe copiar el archivo "data.xls" en esta carpeta para que el programa pueda procesar los horarios.
+
+────────────────────────────────────────
+
+PROCEDIMIENTO
+
+1. Ingresar al molinete mediante acceso remoto.
+
+2. Sincronizar y descargar los datos.
+
+3. Ir a Reportes y configurar:
+
+   * Inicio: fecha buscada
+   * Hasta: fecha buscada
+
+   Ambas fechas deben ser iguales.
+
+4. Aplicar los filtros necesarios y presionar "Exportar".
+
+5. Guardar el archivo con el nombre:
+   data.xls
+
+   Preferentemente en el Escritorio.
+
+6. Copiar el archivo desde el Escritorio y pegarlo en esta misma carpeta.
+
+7. Ejecutar "procesar_horario".
+
+   El programa generará:
+
+   * nuevo.xlsx (horarios procesados)
+   * data.xlsx (copia convertida del archivo original)
+
+8. Utilizar "nuevo.xlsx" para transferir los horarios a la planilla de control horario.
+
+────────────────────────────────────────
+
+ADVERTENCIAS
+
+• Si los datos obtenidos no son correctos, verifique que el archivo data.xls haya sido generado correctamente desde el sistema del molinete.
+
+• El sector SDM trabaja en horario de 22:00 a 06:00 hs.
+
+Como la salida corresponde al día siguiente, no aparecerá si en el reporte se filtra únicamente la fecha buscada.
+
+────────────────────────────────────────
+
+CÓDIGO FUENTE
+
+Si desea ampliar o modificar el programa, el código se encuentra disponible en:
+
+https://github.com/Herobrian5472/procesar-horarios
